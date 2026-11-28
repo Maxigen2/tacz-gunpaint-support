@@ -1,0 +1,40 @@
+name: Bug report / Сообщить об ошибке
+description: Report a GunPaint problem / Сообщите о проблеме в GunPaint
+title: "[Bug] "
+body:
+  - type: input
+    id: versions
+    attributes:
+      label: Versions / Версии
+      description: Minecraft, loader, GunPaint, TaCZ, and Java / Minecraft, загрузчик, GunPaint, TaCZ и Java
+      placeholder: "1.21.1, NeoForge 21.1.251, GunPaint 0.19.0, TaCZ 1.2.0-hotfix, Java 21"
+    validations:
+      required: true
+  - type: dropdown
+    id: environment
+    attributes:
+      label: Where did it happen? / Где возникла ошибка?
+      options:
+        - Singleplayer / Одиночная игра
+        - Dedicated server / Выделенный сервер
+        - Both / В обоих режимах
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce / Шаги для воспроизведения
+      description: Include the item or workbench if relevant / Укажите предмет или стол, если это важно
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: What happened and what did you expect? / Что произошло и чего вы ожидали?
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Logs or screenshots / Логи или скриншоты
+      description: Remove passwords, tokens, and private server addresses from logs before sharing / Перед отправкой уберите пароли, токены и приватные адреса серверов
